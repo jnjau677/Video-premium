@@ -4,7 +4,7 @@ Two clients for the same playlist, plus the analysis that motivated them.
 
 | Path | What it is |
 |---|---|
-| `_extracted/PremiumVideoPlayer/` | The original web app extracted from `PremiumVideoPlayer.zip` (React + Express + TS) |
+| `web/` | The original web app, extracted from the uploaded zip (React + Express + TS) |
 | `android/` | Native Android client — Kotlin, Jetpack Compose, Media3/ExoPlayer |
 | `ANALYSIS.md` | Code review of the web app, severity-ranked with file:line references |
 | `IMPROVEMENTS.md` | Prioritised improvement plan (ship-blockers → debt → premium polish) |
@@ -12,7 +12,7 @@ Two clients for the same playlist, plus the analysis that motivated them.
 ## Run the web app
 
 ```bash
-cd _extracted/PremiumVideoPlayer
+cd web
 npm install
 npm run dev     # http://localhost:5000
 ```
