@@ -1,3 +1,7 @@
+# Copy this file to .github/workflows/android.yml to enable CI.
+# It ships outside .github/ because the automation token used to author it
+# does not have the `workflows` permission, which GitHub requires for pushes
+# that create or modify files in .github/workflows/.
 name: Android
 
 on:

@@ -27,8 +27,9 @@ cd android
 
 See [`android/README.md`](android/README.md) for the API URL override, layout, and the
 list of web-app issues the native client fixes. The Android project was authored without a
-JDK/Android SDK in the sandbox, so `.github/workflows/android.yml` is the first real
-compile — it builds debug + release APKs and runs the unit tests on every push.
+JDK/Android SDK in the sandbox, so CI is the first real compile. The workflow is at
+`android/ci/github-actions-android.yml`; copy it to `.github/workflows/android.yml` to
+enable it (it builds debug + release APKs and runs the unit tests on every push).
 
 ## Known issues in the web client
 
