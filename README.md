@@ -7,7 +7,8 @@ Two clients for the same playlist, plus the analysis that motivated them.
 | `web/` | The original web app, extracted from the uploaded zip (React + Express + TS) |
 | `android/` | Native Android client — Kotlin, Jetpack Compose, Media3/ExoPlayer |
 | `ANALYSIS.md` | Code review of the web app, severity-ranked with file:line references |
-| `IMPROVEMENTS.md` | Prioritised improvement plan (ship-blockers → debt → premium polish) |
+| `IMPROVEMENTS.md` | Improvement plan for the **web** client (round 1) |
+| `android/IMPROVEMENTS.md` | Improvement plan for the **Android** client (round 2, self-review) |
 
 ## Run the web app
 
