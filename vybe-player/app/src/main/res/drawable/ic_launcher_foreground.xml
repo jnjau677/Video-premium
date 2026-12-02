@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- VYBE mark: rounded play badge with a motion wave -->
+    <path android:fillColor="#FF7C5CFF"
+        android:pathData="M42,34h24a8,8 0,0 1,8 8v24a8,8 0,0 1,-8 8h-24a8,8 0,0 1,-8 -8v-24a8,8 0,0 1,8 -8z" />
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M48,44l16,10l-16,10z" />
+    <path android:fillColor="#B3FFFFFF"
+        android:pathData="M26,50h6v8h-6z M80,40h4v28h-4z" />
+</vector>

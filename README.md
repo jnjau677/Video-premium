@@ -5,7 +5,8 @@ Two clients for the same playlist, plus the analysis that motivated them.
 | Path | What it is |
 |---|---|
 | `web/` | The original web app, extracted from the uploaded zip (React + Express + TS) |
-| `android/` | Native Android client — Kotlin, Jetpack Compose, Media3/ExoPlayer |
+| `android/` | Earlier slim native client (Kotlin + Compose + Media3) |
+| `vybe-player/` | **VYBE Player** — full product build: library, gestures, vault, playlist, docs, tests |
 | `ANALYSIS.md` | Code review of the web app, severity-ranked with file:line references |
 | `IMPROVEMENTS.md` | Improvement plan for the **web** client (round 1) |
 | `android/IMPROVEMENTS.md` | Improvement plan for the **Android** client (round 2, self-review) |

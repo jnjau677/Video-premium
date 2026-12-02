@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="vybe_black">#FF000000</color>
+    <color name="vybe_surface">#FF0A0A0B</color>
+    <color name="vybe_accent">#FF7C5CFF</color>
+    <color name="ic_launcher_background">#FF0A0A0B</color>
+</resources>
