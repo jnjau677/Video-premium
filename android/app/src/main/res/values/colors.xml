@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark, immersive player chrome. Mirrors the web theme's "professional" variant. -->
+    <color name="surface">#FF0B0F17</color>
+    <color name="surface_elevated">#FF141A24</color>
+    <color name="accent">#FF3B82F6</color>
+    <color name="on_surface">#FFF8FAFC</color>
+    <color name="icon_bg">#FF0B0F17</color>
+</resources>

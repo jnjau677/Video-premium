@@ -1,0 +1,7 @@
+node_modules/
+dist/
+_extracted/**/node_modules/
+_extracted/**/dist/
+.local/
+.DS_Store
+*.log
